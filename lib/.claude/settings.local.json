@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:pub.dev)",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\enjoyer\\\\Desktop\\\\Flutter\\\\netflix_clone_test\\\\android\\\\app\\\\src\\\\main\\\\kotlin\\\\com\\\\example\\\\netflix_clone_test\")",
+      "Bash(Out-Null)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}
